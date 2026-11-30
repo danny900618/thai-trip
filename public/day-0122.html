@@ -1,0 +1,74 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>1/22 泰式料理烹飪課</title>
+<style>
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --ink: #1d2b2a; --muted: #5d6b69; --line: #d9e0dd; --accent: #0f6e6a;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111a19; --surface: #182322; --ink: #e6eeeb; --muted: #9badA8; --line: #2b3a38; --accent: #5fc2bc;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111a19; --surface: #182322; --ink: #e6eeeb; --muted: #9badA8; --line: #2b3a38; --accent: #5fc2bc;
+  color-scheme: dark;
+}
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans TC", system-ui, -apple-system, "PingFang TC", sans-serif;
+  font-size: 15px; line-height: 1.7;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 24px 48px; }
+.kicker { color: var(--accent); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.04em; margin: 0; }
+h1 { font-size: 1.5rem; margin: 4px 0 12px; text-wrap: balance; }
+.gallery { display: grid; gap: 10px; grid-template-columns: 1fr; }
+.gallery img { width: 100%; height: auto; display: block; border-radius: 10px; background: var(--surface); }
+@media (min-width: 560px) { .gallery { grid-template-columns: 1fr 1fr; } .gallery img.wide { grid-column: 1 / -1; } }
+h2 { font-size: 1.05rem; margin: 26px 0 8px; color: var(--accent); }
+ul { margin: 0; padding-left: 1.2em; }
+li { margin: 4px 0; }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.intro { margin: 0; }
+</style>
+
+<div class="wrap">
+  <p class="kicker">1/22（週五）09:00–12:30</p>
+  <h1>曼谷 Sompong 泰式料理烹飪課</h1>
+
+  <div class="gallery">
+    <img class="wide" src="klook-img-0122/01.webp" alt="Sompong 泰式料理烹飪課">
+    <img src="klook-img-0122/02.webp" alt="Sompong 泰式料理烹飪課">
+    <img src="klook-img-0122/03.webp" alt="Sompong 泰式料理烹飪課">
+  </div>
+
+  <h2>活動介紹</h2>
+  <div class="box">
+    <p class="intro">深入曼谷備受讚譽的 Sompong 泰式廚藝學校，體驗道地的泰國烹飪樂趣！告別觀光陷阱，在專業講師的引導下，您將從當地市場展開美食之旅，學習挑選完美食材，並探索泰國料理背後的故事。</p>
+    <p class="intro">在專屬烹飪台親自動手，從零開始掌握三道主菜、一道甜點和自製咖哩醬！無論您是初學者還是經驗豐富的廚師，講師都能配合您的程度。素食選項和過敏需求皆可滿足。</p>
+    <p class="intro">最棒的是什麼？盡情享用您親手製作的美味佳餚！此外，還能將剩餘的美味帶回家與親友分享。</p>
+  </div>
+
+  <h2>當天內容</h2>
+  <div class="box">
+    <ul>
+      <li>09:00–12:30　烹飪課程</li>
+      <li>先逛當地市場，學習挑選食材</li>
+      <li>親手做三道主菜、一道甜點和自製咖哩醬</li>
+      <li>吃自己做的料理，剩下的可以打包回家</li>
+    </ul>
+  </div>
+
+  <h2>提醒</h2>
+  <div class="box">
+    <ul>
+      <li>有素食或過敏需求，出發前先告知</li>
+      <li>集合地點與接送方式，請以 Klook 訂單為準</li>
+    </ul>
+  </div>
+</div>
