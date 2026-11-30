@@ -9,3 +9,4 @@ dev-dist
 bus.txt
 *.eml
 private/
+*voucher*.pdf

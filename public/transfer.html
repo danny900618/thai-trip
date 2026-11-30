@@ -1,0 +1,121 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>機場接送資訊</title>
+<style>
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --ink: #1d2b2a; --muted: #5d6b69; --line: #d9e0dd; --accent: #0f6e6a;
+  --warn: #9a4a12; --warn-soft: #fbeee6;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111a19; --surface: #182322; --ink: #e6eeeb; --muted: #9bada8; --line: #2b3a38; --accent: #5fc2bc;
+    --warn: #f0a070; --warn-soft: #3a2619;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111a19; --surface: #182322; --ink: #e6eeeb; --muted: #9bada8; --line: #2b3a38; --accent: #5fc2bc;
+  --warn: #f0a070; --warn-soft: #3a2619;
+  color-scheme: dark;
+}
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans TC", system-ui, -apple-system, "PingFang TC", sans-serif;
+  font-size: 15px; line-height: 1.7;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 24px 48px; }
+h1 { font-size: 1.5rem; margin: 0 0 4px; }
+.sub { color: var(--muted); margin: 0 0 18px; }
+h2 { font-size: 1.15rem; margin: 30px 0 10px; color: var(--accent); }
+h3 { font-size: 1rem; margin: 18px 0 8px; }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.box + .box { margin-top: 10px; }
+dl { display: grid; grid-template-columns: 6.5em 1fr; gap: 6px 12px; margin: 0; }
+dt { color: var(--muted); }
+dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.big { font-size: 1.25rem; font-weight: 700; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; }
+.warn { background: var(--warn-soft); color: var(--ink); border-radius: 10px; padding: 10px 12px; margin: 0 0 12px; }
+.warn strong { color: var(--warn); }
+ol, ul { margin: 0; padding-left: 1.3em; }
+li { margin: 4px 0; }
+img { width: 100%; height: auto; display: block; border-radius: 10px; margin-top: 10px; }
+a { color: var(--accent); }
+</style>
+
+<div class="wrap">
+  <h1>機場接送資訊</h1>
+  <p class="sub">給現場人員看訂單號和預訂人姓名就可以核對。</p>
+
+  <h2>1/18（一）接機：機場 → HAUS109</h2>
+  <div class="box">
+    <dl>
+      <dt>訂單號</dt><dd class="big">YKE989056</dd>
+      <dt>預訂人</dt><dd>CHAOPIN HAO</dd>
+      <dt>車型</dt><dd>廂型車 11 人座（最多 10 人、8 件 24 吋行李）</dd>
+      <dt>時間</dt><dd>BR201 12:50 抵達，司機會追蹤航班</dd>
+      <dt>免費等候</dt><dd>從班機抵達起 120 分鐘，之後每 30 分鐘 ฿150</dd>
+      <dt>目的地</dt><dd>HAUS109（Phahon Yothin 14, Ari）</dd>
+      <dt>供應商</dt><dd>CYT　<a href="tel:+66961817716">+66-961817716</a></dd>
+    </dl>
+  </div>
+
+  <h3>集合點怎麼走</h3>
+  <div class="box">
+    <ol>
+      <li>領完行李後，從 <strong>B 出口</strong>出來，右轉直走。</li>
+      <li>看到 <strong>4 號門</strong>後，再往前走約 10 公尺。</li>
+      <li>接機點就在 <strong>AOT 櫃檯正對面</strong>，有 Klook 的牌子。</li>
+      <li>向接機人員出示訂單（訂單號＋預訂人姓名）。</li>
+      <li>接機人員核對後，會聯絡司機開車過來。</li>
+    </ol>
+    <img src="transfer-img/pickup-1.png" alt="B 出口與 4 號門旁的 AOT 櫃檯">
+    <img src="transfer-img/pickup-2.png" alt="接機點的 Klook 牌子位置">
+  </div>
+
+  <h2>1/23（六）送機：HAUS109 → 機場</h2>
+  <div class="warn"><strong>10:30 在住處大廳集合。</strong>廂型車要求在 11:00 前 30 分鐘就到大廳等。</div>
+
+  <div class="box">
+    <h3 style="margin-top:0">車 1：廂型車 11 人座</h3>
+    <dl>
+      <dt>訂單號</dt><dd class="big">KAH383231</dd>
+      <dt>預訂人</dt><dd>CHAOPIN HAO</dd>
+      <dt>載客量</dt><dd>最多 10 人、8 件 24 吋行李</dd>
+      <dt>接送時間</dt><dd>11:00，請 10:30 前在大廳等</dd>
+      <dt>免費等候</dt><dd>到 11:30，之後可能收等候費</dd>
+      <dt>供應商</dt><dd>CYT　<a href="tel:+66961817716">+66-961817716</a></dd>
+    </dl>
+  </div>
+
+  <div class="box">
+    <h3 style="margin-top:0">車 2：電動轎車 4 人座</h3>
+    <dl>
+      <dt>訂單號</dt><dd class="big">PBJ745680</dd>
+      <dt>預訂人</dt><dd>CHAOPIN HAO</dd>
+      <dt>載客量</dt><dd>最多 3 人、3 件 24 吋行李</dd>
+      <dt>接送時間</dt><dd>11:00，請至少 5 分鐘前在大廳等</dd>
+      <dt>會面方式</dt><dd>司機會舉姓名牌，在大廳外的主要車道或入口等；上車時出示訂單並確認目的地</dd>
+      <dt>免費等候</dt><dd>到 11:30，之後可能收等候費</dd>
+      <dt>供應商</dt><dd>Okasto　<a href="tel:+66927484646">+66-927484646</a></dd>
+    </dl>
+  </div>
+
+  <h2>行李規則（很重要）</h2>
+  <div class="box">
+    <ul>
+      <li>24 吋算 1 件；超過 24 吋、未滿 28 吋算 <strong>2 件</strong>；28 吋以上算 <strong>3 件</strong>。</li>
+      <li>輪椅、嬰兒車、高爾夫球具等算 1 件超大型行李。</li>
+      <li>人數或行李超過車輛上限，司機可以拒載，<strong>而且不退款</strong>。</li>
+    </ul>
+    <img src="transfer-img/luggage.png" alt="行李尺寸對照表">
+  </div>
+
+  <h2>取消規定</h2>
+  <div class="box">
+    <p style="margin:0">三張訂單都是接送時間 24 小時前可以免費取消。</p>
+  </div>
+</div>
