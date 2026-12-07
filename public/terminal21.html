@@ -1,0 +1,69 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terminal 21 購物中心</title>
+<style>
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --ink: #1d2b2a; --muted: #5d6b69; --line: #d9e0dd; --accent: #0f6e6a;
+  --warn: #9a4a12; --warn-soft: #fbeee6;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111a19; --surface: #182322; --ink: #e6eeeb; --muted: #9bada8; --line: #2b3a38; --accent: #5fc2bc;
+    --warn: #f0a070; --warn-soft: #3a2619;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111a19; --surface: #182322; --ink: #e6eeeb; --muted: #9bada8; --line: #2b3a38; --accent: #5fc2bc;
+  --warn: #f0a070; --warn-soft: #3a2619;
+  color-scheme: dark;
+}
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans TC", system-ui, -apple-system, "PingFang TC", sans-serif;
+  font-size: 15px; line-height: 1.7;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 24px 48px; }
+h1 { font-size: 1.5rem; margin: 0 0 4px; }
+.sub { color: var(--muted); margin: 0 0 18px; }
+h2 { font-size: 1.15rem; margin: 30px 0 10px; color: var(--accent); }
+h3 { font-size: 1rem; margin: 18px 0 8px; }
+dl { display: grid; grid-template-columns: 5em 1fr; gap: 6px 12px; margin: 0; }
+dt { color: var(--accent); font-weight: 700; }
+dd { margin: 0; min-width: 0; }
+.warn { background: var(--warn-soft); border-radius: 10px; padding: 10px 12px; margin: 0; }
+.warn strong { color: var(--warn); }
+</style>
+
+<div class="wrap">
+  <h1>Terminal 21 購物中心</h1>
+  <p class="sub">各樓層以不同城市為主題。</p>
+
+  <h2>樓層介紹</h2>
+  <div class="box">
+    <dl>
+      <dt>LG<br>加勒比</dt><dd>超商、雜貨店、美妝店、速食店</dd>
+      <dt>GF<br>羅馬</dt><dd>泰國本土品牌和國際品牌</dd>
+      <dt>MF<br>巴黎</dt><dd>國際大廠品牌，星巴克在這層</dd>
+      <dt>1F<br>東京</dt><dd>以女性商品為主，流行潮店林立</dd>
+      <dt>2F<br>倫敦</dt><dd>以男性商品為主，多為歐美風格</dd>
+      <dt>3F<br>伊斯坦堡</dt><dd>潮流品牌區，深受年輕人喜愛</dd>
+      <dt>4F、5F<br>舊金山</dt><dd><strong>美食餐廳區</strong>，肚子餓來這裡</dd>
+      <dt>6F<br>好萊塢</dt><dd>電影院，也有健身房和電信公司</dd>
+    </dl>
+  </div>
+
+  <h2>美食街（Pier 21）付款方式</h2>
+  <div class="warn"><strong>先儲值才能買。</strong>跟台灣美食街不一樣，不能直接付現。</div>
+  <div class="box" style="margin-top:10px">
+    <ol style="margin:0;padding-left:1.3em">
+      <li>在入口處的「<strong>COUPON</strong>」櫃檯儲值，換一張儲值卡。</li>
+      <li>之後每家店都直接用儲值卡感應消費。</li>
+      <li>沒用完的金額，離開時可以<strong>全額退回現金</strong>。</li>
+    </ol>
+  </div>
+</div>
