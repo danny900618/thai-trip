@@ -35,6 +35,12 @@ ul { margin: 0; padding-left: 1.2em; }
 li { margin: 4px 0; }
 .box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
 .intro { margin: 0; }
+.big { font-size: 1.1rem; font-weight: 700; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; }
+dl { margin: 0; display: grid; grid-template-columns: 6.5em 1fr; gap: 6px 10px; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+.warn { background: var(--surface); border: 1px solid var(--accent); border-radius: 10px; padding: 10px 12px; margin: 0 0 12px; }
+a { color: var(--accent); }
 </style>
 
 <div class="wrap">
@@ -47,9 +53,34 @@ li { margin: 4px 0; }
     <img src="klook-img-0122/03.webp" alt="Sompong 泰式料理烹飪課">
   </div>
 
+  <h2>訂單資訊（現場出示）</h2>
+  <div class="box">
+    <dl>
+      <dt>訂單號</dt><dd class="big">MYV255194</dd>
+      <dt>預訂人</dt><dd>CHAO PIN HAO</dd>
+      <dt>方案</dt><dd>泰式最愛菜單與市場導覽（09:00–12:30）</dd>
+      <dt>人數</dt><dd>成人 9 位，已分成 9 張憑證</dd>
+      <dt>日期</dt><dd>2027/1/19</dd>
+      <dt>飲食要求</dt><dd>9 位都填「無」</dd>
+    </dl>
+    <p class="intro" style="margin:12px 0 6px"><strong>各人憑證號</strong>（每人各掃自己的 QR Code 兌換，QR 在 Klook 訂單／PDF 裡）</p>
+    <dl>
+      <dt>成人 1</dt><dd>KLK4496148694</dd>
+      <dt>成人 2</dt><dd>KLK6135228629</dd>
+      <dt>成人 3</dt><dd>KLK6750941881</dd>
+      <dt>成人 4</dt><dd>KLK7665931121</dd>
+      <dt>成人 5</dt><dd>KLK9686646601</dd>
+      <dt>成人 6</dt><dd>KLK8044969569</dd>
+      <dt>成人 7</dt><dd>KLK3059191858</dd>
+      <dt>成人 8</dt><dd>KLK7807042226</dd>
+      <dt>成人 9</dt><dd>KLK4149607146</dd>
+    </dl>
+  </div>
+
   <h2>地點</h2>
   <div class="box">
-    <p class="intro">Sompong Thai Cooking School<br>2, 6-2/7 Waiti, Si Lom, Bang Rak, Bangkok 10500, Thailand</p>
+    <p class="intro">Sompong Thai Cooking School（Sompong 泰式廚藝學校）<br>2, 6-2/7 Si Lom Soi 13, Bang Rak, Bangkok 10500, Thailand</p>
+    <p class="intro">在是隆 13 巷中段，右手邊的<strong>黃色建築物</strong>。</p>
   </div>
 
   <h2>怎麼去</h2>
@@ -85,32 +116,22 @@ li { margin: 4px 0; }
       <li>英語導遊</li>
       <li>所有必要食材</li>
       <li>泰式最愛菜單＋市場導覽</li>
-      <li>打抛豬肉飯＋荷包蛋</li>
+      <li>打拋豬肉飯＋荷包蛋</li>
       <li>冬蔭功</li>
       <li>青木瓜沙拉（附蔬果雕刻）</li>
       <li>芒果糯米飯</li>
-      <li>食譜</li>
-    </ul>
-  </div>
-
-  <h2>參考菜單</h2>
-  <div class="box">
-    <p class="intro">以下是官網列的<strong>週五</strong>參考菜單。1/19 是週二，菜色可能不同，實際內容以所選方案為準。</p>
-    <ul>
-      <li>自製綠咖哩醬</li>
-      <li>綠咖哩雞</li>
-      <li>泰式酸辣蝦湯</li>
-      <li>泰式炒河粉</li>
-      <li>芒果糯米飯</li>
+      <li>食譜、烹飪證書</li>
     </ul>
   </div>
 
   <h2>提醒</h2>
   <div class="box">
     <ul>
-      <li>有素食或過敏需求，出發前先告知</li>
-      <li>參考菜單不一定都在你選的方案內，請先確認方案</li>
-      <li>集合地點與接送方式，請以 Klook 訂單為準</li>
+      <li>本方案的菜色就是上面「費用包含」那 4 道（打拋豬飯、冬蔭功、青木瓜沙拉、芒果糯米飯）；官網的每日參考菜單是另一個方案，不用管</li>
+      <li>9 位的飲食要求都填「無」；如果臨時有人要素食或過敏，先跟 Klook／學校說</li>
+      <li>課程僅限付費學員參加</li>
+      <li>6 歲以上與成人同價；交通費、小費、個人消費不含</li>
+      <li>1/17 00:00（曼谷時間）前可免費取消</li>
     </ul>
   </div>
 </div>

@@ -10,3 +10,4 @@ bus.txt
 *.eml
 private/
 *voucher*.pdf
+klook_*.pdf
